@@ -24,5 +24,8 @@
     "inDev": true,
     "strategy": "inject",
     "clearDist": true
+  },
+  "overrides": {
+    "node-forge": "1.4.4"
   }
 }
